@@ -65,6 +65,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-333 - Sorted](day-333/day-333.md)
 
+[Day-334 - Jest Config](day-334/day-334.md)
+
 </details>
 
 <details Closed>
