@@ -3,6 +3,18 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 <details Open>
 
+<summary> December </summary>
+
+## December
+
+[Day-335 - Testing Pains](day-335/day-335.md)
+
+[Day-336 - You Know What Time It Is](day-336/day-336.md)
+
+</details>
+
+<details Closed>
+
 <summary> November </summary>
 
 ## November
