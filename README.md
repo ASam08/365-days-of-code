@@ -13,6 +13,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-337 - Testing Time S1 E2](day-337/day-337.md)
 
+[Day-338 - S3 Tests](day-338/day-338.md)
+
 </details>
 
 <details Closed>
