@@ -15,6 +15,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-338 - S3 Tests](day-338/day-338.md)
 
+[Day-339 - A Plethora Of Tests](day-339/day-339.md)
+
 </details>
 
 <details Closed>
