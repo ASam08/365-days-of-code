@@ -17,6 +17,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-339 - A Plethora Of Tests](day-339/day-339.md)
 
+[Day-340 - More Than A Plethora](day-340/day-340.md)
+
 </details>
 
 <details Closed>
