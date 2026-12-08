@@ -21,6 +21,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-341 - Testing Done (Almost)](day-341/day-341.md)
 
+[Day-342 - Full Coverage](day-342/day-342.md)
+
 </details>
 
 <details Closed>
