@@ -23,6 +23,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-342 - Full Coverage](day-342/day-342.md)
 
+[Day-343 - Lint Time](day-343/day-343.md)
+
 </details>
 
 <details Closed>
