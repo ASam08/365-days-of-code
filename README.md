@@ -27,6 +27,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-344 - Email Time](day-344/day-344.md)
 
+[Day-345 - Clear The Lint](day-345/day-345.md)
+
 </details>
 
 <details Closed>
