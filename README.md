@@ -29,6 +29,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-345 - Clear The Lint](day-345/day-345.md)
 
+[Day-346 - More Dependabot](day-346/day-346.md)
+
 </details>
 
 <details Closed>
