@@ -33,6 +33,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-347 - Forgot Password Form](day-347/day-347.md)
 
+[Day-348 - Reset Password Refined](day-348/day-348.md)
+
 </details>
 
 <details Closed>
