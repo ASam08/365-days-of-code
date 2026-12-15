@@ -35,6 +35,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-348 - Reset Password Refined](day-348/day-348.md)
 
+[Day-349 - Forgot Password, Really](day-349/day-349.md)
+
 </details>
 
 <details Closed>
