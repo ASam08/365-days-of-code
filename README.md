@@ -37,6 +37,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-349 - Forgot Password, Really](day-349/day-349.md)
 
+[Day-350 - Copy The Leader](day-350/day-350.md)
+
 </details>
 
 <details Closed>
