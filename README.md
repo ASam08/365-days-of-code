@@ -41,6 +41,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-351 - Docs Update](day-351/day-351.md)
 
+[Day-352 - Dynamic Routes](day-352/day-352.md)
+
 </details>
 
 <details Closed>
