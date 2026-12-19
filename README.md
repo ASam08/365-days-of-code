@@ -43,6 +43,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-352 - Dynamic Routes](day-352/day-352.md)
 
+[Day-353 - Meet Quiet Closet](day-353/day-353.md)
+
 </details>
 
 <details Closed>
