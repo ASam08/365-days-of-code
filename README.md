@@ -45,6 +45,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-353 - Meet Quiet Closet](day-353/day-353.md)
 
+[Day-354 - Quiet Closet Rebranded](day-354/day-354.md)
+
 </details>
 
 <details Closed>
