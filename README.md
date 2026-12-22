@@ -49,6 +49,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-355 - Nearly There](day-355/day-355.md)
 
+[Day-356 - Quiet Closet Launched](day-356/day-356.md)
+
 </details>
 
 <details Closed>
