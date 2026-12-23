@@ -51,6 +51,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-356 - Quiet Closet Launched](day-356/day-356.md)
 
+[Day-357 - Quiet Tidy Up](day-357/day-357.md)
+
 </details>
 
 <details Closed>
