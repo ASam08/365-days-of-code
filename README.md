@@ -53,6 +53,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-357 - Quiet Tidy Up](day-357/day-357.md)
 
+[Day-358 - Accessibility](day-358/day-358.md)
+
 </details>
 
 <details Closed>
