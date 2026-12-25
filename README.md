@@ -55,6 +55,8 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-358 - Accessibility](day-358/day-358.md)
 
+[Day-359 - Mobile Manifest](day-359/day-359.md)
+
 </details>
 
 <details Closed>
