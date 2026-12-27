@@ -57,6 +57,10 @@ Welcome to 365 days of code - coding every day for a year, little and often
 
 [Day-359 - Mobile Manifest](day-359/day-359.md)
 
+[Day-360 - Error Time](day-360/day-360.md)
+
+[Day-361 - Lenth Limits](day-361/day-361.md)
+
 </details>
 
 <details Closed>
